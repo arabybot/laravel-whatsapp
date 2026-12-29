@@ -98,7 +98,8 @@ ArabyBot::otp()->verify($request->session()->get('login'), $request->input('code
 The controller, routes, migration and both pages of such a login are in
 [Laravel WhatsApp OTP](https://arabybot.com/integrations/laravel?lang=en), tested on Laravel 13. Every field, limit and refusal is
 in the [WhatsApp OTP API](https://arabybot.com/guides/whatsapp-otp-api?lang=en) guide. These calls use the two keys of an OTP app
-(`ARABYBOT_OTP_PUBLIC_KEY`, `ARABYBOT_OTP_SECRET`) and work without a WhatsApp number of your own.
+(`ARABYBOT_OTP_PUBLIC_KEY`, `ARABYBOT_OTP_SECRET`) and work without a WhatsApp number of your own: codes leave from a shared
+number, with no monthly fee. [What each WhatsApp OTP provider charges](https://arabybot.com/guides/whatsapp-otp-providers?lang=en).
 
 ## Arab phone numbers
 
@@ -195,4 +196,4 @@ MIT; the numbering plans are under the Apache License 2.0, see [NOTICE](NOTICE).
 
 ## بالعربية
 
-حزمة لارافيل ترسل الإشعارات على واتساب بالقوالب التي وافقت عليها ميتا، وتقبل أرقام 22 دولة عربية كما يكتبها الناس (`٠١٠٠١٢٣٤٥٦٧` أو `0100 123 4567`)، وتستقبل الـ webhooks بعد التحقق من توقيعها. الإرسال من رقمك أنت عبر [عربي بوت](https://arabybot.com/solutions/whatsapp)، وعليه أيضًا بوت واتساب يرد على عملائك بالعربية.
+حزمة لارافيل ترسل الإشعارات على واتساب بالقوالب التي وافقت عليها ميتا، وتقبل أرقام 22 دولة عربية كما يكتبها الناس (`٠١٠٠١٢٣٤٥٦٧` أو `0100 123 4567`)، وتستقبل الـ webhooks بعد التحقق من توقيعها. الإرسال من رقمك أنت عبر [عربي بوت](https://arabybot.com/solutions/whatsapp)، وعليه أيضًا بوت واتساب يرد على عملائك بالعربية. وتسجيل الدخول برمز على واتساب يعمل من رقم مشترك بلا اشتراك شهري: قارن [مزوّدي رمز التحقق على واتساب](https://arabybot.com/guides/whatsapp-otp-providers) وأسعارهم.
