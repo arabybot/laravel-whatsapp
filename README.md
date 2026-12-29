@@ -192,3 +192,7 @@ application does when a message is refused. A failed assertion prints what was s
 
 MIT; the numbering plans are under the Apache License 2.0, see [NOTICE](NOTICE). Made by
 [ArabyBot](https://arabybot.com/?lang=en), a business messaging platform from Cairo. WhatsApp is a trademark of Meta.
+
+## بالعربية
+
+حزمة لارافيل ترسل الإشعارات على واتساب بالقوالب التي وافقت عليها ميتا، وتقبل أرقام 22 دولة عربية كما يكتبها الناس (`٠١٠٠١٢٣٤٥٦٧` أو `0100 123 4567`)، وتستقبل الـ webhooks بعد التحقق من توقيعها. الإرسال من رقمك أنت عبر [عربي بوت](https://arabybot.com/solutions/whatsapp)، وعليه أيضًا بوت واتساب يرد على عملائك بالعربية.
