@@ -80,6 +80,26 @@ Notification::route('whatsapp', '+966501234567')->notify(new OrderShipped($order
 
 Where the key is made, and what each refusal means: [the WhatsApp API in PHP and Laravel](https://arabybot.com/guides/whatsapp-api-php?lang=en).
 
+## Login codes on WhatsApp
+
+`arabybot/arabybot-php` comes with this package, so a phone login needs two calls. The first makes a code and sends it, the
+second checks what the person typed. Your application never sees or stores the code, only the id of the request:
+
+```php
+use ArabyBot\Laravel\Facades\ArabyBot;
+
+$sent = ArabyBot::otp()->send(['phone' => '+201001234567', 'lang' => 'ar']);
+$request->session()->put('login', $sent['request_id']);
+
+// on the next page
+ArabyBot::otp()->verify($request->session()->get('login'), $request->input('code')); // throws when it is wrong
+```
+
+The controller, routes, migration and both pages of such a login are in
+[Laravel WhatsApp OTP](https://arabybot.com/integrations/laravel?lang=en), tested on Laravel 13. Every field, limit and refusal is
+in the [WhatsApp OTP API](https://arabybot.com/guides/whatsapp-otp-api?lang=en) guide. These calls use the two keys of an OTP app
+(`ARABYBOT_OTP_PUBLIC_KEY`, `ARABYBOT_OTP_SECRET`) and work without a WhatsApp number of your own.
+
 ## Arab phone numbers
 
 ```php

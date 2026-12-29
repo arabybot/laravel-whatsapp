@@ -4,7 +4,7 @@
     "type": "library",
     "license": "MIT",
     "keywords": ["laravel", "whatsapp", "laravel-notifications", "notification-channel", "whatsapp-templates", "phone-number", "e164", "validation", "arabic", "webhook"],
-    "homepage": "https://arabybot.com/guides/whatsapp-api-php?lang=en",
+    "homepage": "https://arabybot.com/integrations/laravel?lang=en",
     "authors": [
         {
             "name": "ArabyBot",
